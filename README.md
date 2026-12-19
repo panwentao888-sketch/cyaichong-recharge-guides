@@ -1,2 +1,11 @@
-# cyaichong-recharge-guides
-ChatGPT、Gemini 和 Grok Super 订阅充值指南，汇总套餐说明、下单与支付流程、售后说明及常见问题。
+# AI 订阅充值与使用指南
+
+[cyaichong.com](https://cyaichong.com/) 的中文指南，涵盖 ChatGPT、Gemini 和 Grok。先看套餐和账号资格，再对照付款渠道、到账和售后说明。
+
+| 基础指南 | 先看什么 |
+| --- | --- |
+| [ChatGPT Plus 充值指南](docs/chatgpt-recharge-guide.md) | 官方订阅与第三方下单、到账核对 |
+| [Gemini 充值指南](docs/gemini-recharge-guide.md) | Google AI Plus、Pro、Ultra 怎么选 |
+| [Grok Super 充值指南](docs/grok-super-recharge-guide.md) | Super 与 SuperGrok 的区别、账单入口 |
+
+价格、权益、支付方式和地区资格以各产品的官方页面及实际结账页为准。本仓库不是 OpenAI、Google、Grok 或 X 的官方订阅入口。不要在 GitHub 或第三方页面公开密码、验证码、登录令牌、付款凭证或订单细节。
