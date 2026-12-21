@@ -55,7 +55,7 @@
 
 **查看服务与套餐：** [https://cyaichong.com/](https://cyaichong.com/)
 
-**查看 ChatGPT Plus 使用教程：** [打开 Plus 自助充值教程](https://cyaichong.com/blog/tutorial-chatgpt-plus-self-recharge.html)
+**查看本站其他 AI 充值指南：** [访问 cyaichong.com](https://cyaichong.com/)，以网站当前页面展示的教程和服务入口为准。
 
 ## 四、付款后怎样确认会员是否生效？
 
