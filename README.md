@@ -6,7 +6,7 @@
 | --- | --- |
 | [ChatGPT Plus / Pro 充值指南（2026）](docs/chatgpt-plus-pro-recharge-guide-2026.md) | 套餐区别、购买渠道、下单核对与账号安全 |
 | [ChatGPT Plus 充值指南](docs/chatgpt-recharge-guide.md) | 官方订阅与第三方下单、到账核对 |
-| [Gemini 充值指南](docs/gemini-recharge-guide.md) | Google AI Plus、Pro、Ultra 怎么选 |
+| [Gemini AI 会员充值指南（2026）](docs/gemini-ai-membership-recharge-guide-2026.md) | Plus、Pro、Ultra 套餐区别、购买与到账核对 |\n| [Gemini 基础充值指南](docs/gemini-recharge-guide.md) | Google AI 套餐与账号资格检查 |
 | [Grok Super 充值指南](docs/grok-super-recharge-guide.md) | Super 与 SuperGrok 的区别、账单入口 |
 
 价格、权益、支付方式和地区资格以各产品的官方页面及实际结账页为准。本仓库不是 OpenAI、Google、Grok 或 X 的官方订阅入口。不要在 GitHub 或第三方页面公开密码、验证码、登录令牌、付款凭证或订单细节。
